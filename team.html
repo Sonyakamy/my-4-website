@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Команда — ALRUD</title>
+  <meta name="description" content="Партнёры и юристы ALRUD.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo"><span class="logo__mark">A</span><span class="logo__text">ALRUD<small>law firm</small></span></a>
+      <nav class="nav" id="nav">
+        <a href="index.html">Главная</a><a href="about.html">О компании</a><a href="practices.html">Практики</a>
+        <a href="team.html" class="active">Команда</a><a href="careers.html">Карьера</a>
+        <a href="news.html">Новости</a><a href="contacts.html">Контакты</a>
+      </nav>
+      <div class="header__actions">
+        <a href="contacts.html" class="btn btn--ghost">Связаться</a>
+        <button class="burger" id="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="page-hero__eyebrow">Команда</p>
+      <h1>Наши юристы</h1>
+      <p>25 партнёров и более 200 специалистов — признанные эксперты в своих областях.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="team__filters">
+        <button class="filter active" data-filter="all">Все</button>
+        <button class="filter" data-filter="senior">Старшие партнёры</button>
+        <button class="filter" data-filter="partner">Партнёры</button>
+      </div>
+      <div class="team__grid">
+        <article class="lawyer" data-role="senior"><div class="lawyer__avatar">МА</div><h3>Максим Алексеев</h3><p>Старший партнёр</p></article>
+        <article class="lawyer" data-role="senior"><div class="lawyer__avatar">ВР</div><h3>Василий Рудомино</h3><p>Старший партнёр, адвокат</p></article>
+        <article class="lawyer" data-role="partner"><div class="lawyer__avatar">АЖ</div><h3>Александр Жарский</h3><p>Партнёр, адвокат, к.ю.н.</p></article>
+        <article class="lawyer" data-role="partner"><div class="lawyer__avatar">АД</div><h3>Антон Джуплин</h3><p>Партнёр</p></article>
+        <article class="lawyer" data-role="partner"><div class="lawyer__avatar">АЖ</div><h3>Андрей Жарский</h3><p>Партнёр, к.ю.н., адвокат</p></article>
+        <article class="lawyer" data-role="partner"><div class="lawyer__avatar">МО</div><h3>Мария Осташенко</h3><p>Партнёр</p></article>
+        <article class="lawyer" data-role="partner"><div class="lawyer__avatar">ГЗ</div><h3>Герман Захаров</h3><p>Партнёр</p></article>
+        <article class="lawyer" data-role="partner"><div class="lawyer__avatar">СП</div><h3>Сергей Петрачков</h3><p>Партнёр, адвокат, к.ю.н.</p></article>
+        <article class="lawyer" data-role="partner"><div class="lawyer__avatar">МГ</div><h3>Магомед Гасанов</h3><p>Партнёр, адвокат, к.ю.н.</p></article>
+        <article class="lawyer" data-role="partner"><div class="lawyer__avatar">ДК</div><h3>Дмитрий Купцов</h3><p>Партнёр, адвокат, LL.M.</p></article>
+        <article class="lawyer" data-role="partner"><div class="lawyer__avatar">СХ</div><h3>Сергей Ханаев</h3><p>Партнёр, адвокат</p></article>
+        <article class="lawyer" data-role="partner"><div class="lawyer__avatar">АК</div><h3>Александр Клещёв</h3><p>Партнёр, адвокат</p></article>
+        <article class="lawyer" data-role="partner"><div class="lawyer__avatar">ЕБ</div><h3>Екатерина Боева</h3><p>Партнёр</p></article>
+        <article class="lawyer" data-role="partner"><div class="lawyer__avatar">МЕ</div><h3>Маргарита Егиазарова</h3><p>Партнёр, к.ю.н.</p></article>
+        <article class="lawyer" data-role="partner"><div class="lawyer__avatar">СА</div><h3>Сергей Артемьев</h3><p>Партнёр, адвокат</p></article>
+        <article class="lawyer" data-role="partner"><div class="lawyer__avatar">АМ</div><h3>Андрей Мурыгин</h3><p>Партнёр</p></article>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand"><span class="logo__mark">A</span><p>ALRUD — юридическая компания международного уровня.</p></div>
+      <div class="footer__links">
+        <a href="about.html">О компании</a><a href="practices.html">Практики</a><a href="team.html">Команда</a>
+        <a href="careers.html">Карьера</a><a href="news.html">Новости</a><a href="contacts.html">Контакты</a>
+      </div>
+      <p class="footer__copy">© 2025 ALRUD. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

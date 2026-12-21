@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты — ALRUD</title>
+  <meta name="description" content="Контакты юридической компании ALRUD. Офисы в Москве, Дубае и Лондоне.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo"><span class="logo__mark">A</span><span class="logo__text">ALRUD<small>law firm</small></span></a>
+      <nav class="nav" id="nav">
+        <a href="index.html">Главная</a><a href="about.html">О компании</a><a href="practices.html">Практики</a>
+        <a href="team.html">Команда</a><a href="careers.html">Карьера</a>
+        <a href="news.html">Новости</a><a href="contacts.html" class="active">Контакты</a>
+      </nav>
+      <div class="header__actions">
+        <a href="contacts.html" class="btn btn--ghost">Связаться</a>
+        <button class="burger" id="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="page-hero__eyebrow">Контакты</p>
+      <h1>Свяжитесь с нами</h1>
+      <p>Ответим в течение одного рабочего дня и предложим удобный формат обсуждения.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container contact__grid">
+      <div>
+        <h2 style="font-family:var(--font-serif);font-size:2rem;margin-bottom:16px;">Обсудим вашу задачу</h2>
+        <p class="contact__text">Заполните форму — партнёр свяжется с вами лично и предложит план действий.</p>
+        <ul class="contact__list">
+          <li><strong>Москва</strong> — Цветной бульвар, 2, БЦ «Романов Двор»</li>
+          <li><strong>Телефон</strong> — +7 (495) 234-00-00</li>
+          <li><strong>Email</strong> — info@alrud.example</li>
+          <li><strong>HR</strong> — hr@alrud.example</li>
+          <li><strong>Пресса</strong> — press@alrud.example</li>
+        </ul>
+      </div>
+      <form class="form" id="contactForm">
+        <input type="text" name="name" placeholder="Ваше имя" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <input type="tel" name="phone" placeholder="Телефон">
+        <select name="topic">
+          <option value="">Тема обращения</option>
+          <option>Корпоративное право / M&A</option>
+          <option>Налоги</option>
+          <option>Разрешение споров</option>
+          <option>Комплаенс</option>
+          <option>Карьера</option>
+          <option>Другое</option>
+        </select>
+        <textarea name="message" rows="4" placeholder="Опишите задачу" required></textarea>
+        <button type="submit" class="btn btn--primary">Отправить заявку</button>
+        <p class="form__note">Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="section section--dark">
+    <div class="container">
+      <div class="section__head">
+        <p class="eyebrow">Офисы</p>
+        <h2>Где мы находимся</h2>
+      </div>
+      <div class="offices__grid">
+        <div class="office">
+          <h3>Москва</h3>
+          <p>Цветной бульвар, 2</p>
+          <p>БЦ «Романов Двор», 7 этаж</p>
+          <p>+7 (495) 234-00-00</p>
+          <p>moscow@alrud.example</p>
+        </div>
+        <div class="office">
+          <h3>Дубай</h3>
+          <p>DIFC, Gate Village 4</p>
+          <p>Level 5, Office 501</p>
+          <p>+971 4 555 00 00</p>
+          <p>dubai@alrud.example</p>
+        </div>
+        <div class="office">
+          <h3>Лондон</h3>
+          <p>30 St Mary Axe, 24th Floor</p>
+          <p>London EC3A 8BF</p>
+          <p>+44 20 7946 0000</p>
+          <p>london@alrud.example</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand"><span class="logo__mark">A</span><p>ALRUD — юридическая компания международного уровня.</p></div>
+      <div class="footer__links">
+        <a href="about.html">О компании</a><a href="practices.html">Практики</a><a href="team.html">Команда</a>
+        <a href="careers.html">Карьера</a><a href="news.html">Новости</a><a href="contacts.html">Контакты</a>
+      </div>
+      <p class="footer__copy">© 2025 ALRUD. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
